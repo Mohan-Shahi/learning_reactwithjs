@@ -1,0 +1,19 @@
+
+
+
+.conten-message{
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    gap: 10px;
+}
+
+.user-container{
+    display: flex;
+    justify-content: end;
+    gap: 7px;
+}
+.robot-container{
+    display: flex;
+    gap: 7px;
+}
